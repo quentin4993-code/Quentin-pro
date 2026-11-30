@@ -298,3 +298,8 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Coupés : « Putain », 9273 (doublon 12-14 km), 9280 (5h30/chaleur), 9304, toutes les reprises et blancs. Re-transcription OK.
 - Générateur : scratchpad `j8/gen.py`. Livré : `out/J8-SortieLongue-V1.mp4` (~35 Mo, 53 s), couvertures `Couverture-J8-Falaise.jpg` / `Couverture-J8-Course.jpg`, puis (demandé « meilleure couverture ») `Couverture-J8-Aube.jpg` (lever de soleil sur le sentier) / `Couverture-J8-Portrait.jpg`, titre « 12 km à 5h30 ».
 - 3e série de couvertures J-8 (« Fais en d'autre ») : Cash (« Je l'ai payé cash »), Dur (« C'était trop dur »), Falaise2 (« Plus que 8 jours »), Pont (« Dernière sortie longue »).
+
+### Carrousel J-6 « Ma prépa en chiffres » (30/11/2026)
+- Chiffres Strava semaine par semaine (19 oct → 29 nov) : 227,6 km · 6 048 m D+ · 35 h 55 (arrondi « 36 h »). Plus grosse semaine 26 oct-1 nov (41,1 km · 8 h 31).
+- 7 diapos (`src/tiktok/CarouselJ6.tsx`, compositions `CarJ6Insta` 1080×1350 et `CarJ6TikTok` 1080×1920, 1 image = 1 diapo) : couverture casquette/mer · 3 gros chiffres (piste de dos) · semaine par semaine (barres simples) · « 8 fois la distance, 10 fois le D+ » (trio) · « Jamais tout seul » (4 photos de groupe) · « Et des jours où j'en pouvais plus » · affiche « Rendez-vous le 6 décembre ».
+- Photos dans `public/car-j6/` (non versionnées : photos de personnes). Livré : `out/carrousel-J6/J6-Insta-1..7.jpg` et `J6-TikTok-1..7.jpg`.
