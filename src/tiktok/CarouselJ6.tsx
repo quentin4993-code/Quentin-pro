@@ -28,7 +28,7 @@ const Grad: React.FC<{ top?: number; bottom?: number }> = ({ top = 0.5, bottom =
 
 const Page: React.FC<{ n: number }> = ({ n }) => (
   <AbsoluteFill style={{ justifyContent: "flex-end", alignItems: "flex-end", padding: 40 }}>
-    <div style={{ ...T, fontWeight: 600, fontSize: 30, opacity: 0.9 }}>{n}/7</div>
+    <div style={{ ...T, fontWeight: 600, fontSize: 30, opacity: 0.9 }}>{n}/8</div>
   </AbsoluteFill>
 );
 
@@ -41,7 +41,7 @@ export const CarouselJ6: React.FC = () => {
   if (i === 0)
     return (
       <AbsoluteFill>
-        <Img src={img("casquette")} style={{ ...cover, objectPosition: "50% 70%" }} />
+        <Img src={img("sommet")} style={{ ...cover, objectPosition: "50% 55%" }} />
         <Grad top={0.55} />
         <AbsoluteFill style={{ alignItems: "center", paddingTop: pad, gap: 18 }}>
           <div style={{ ...T, fontWeight: 800, fontSize: 118, lineHeight: 1.02, maxWidth: 940 }}>Ma prépa en chiffres</div>
@@ -98,8 +98,8 @@ export const CarouselJ6: React.FC = () => {
   if (i === 3)
     return (
       <AbsoluteFill>
-        <Img src={img("trio")} style={{ ...cover, objectPosition: "50% 75%" }} />
-        <Grad top={0.6} />
+        <Img src={img("nuages")} style={{ ...cover, objectPosition: "50% 85%" }} />
+        <Grad top={0.35} />
         <AbsoluteFill style={{ alignItems: "center", paddingTop: pad - 20, gap: 10 }}>
           <div style={{ ...T, fontWeight: 600, fontSize: 50 }}>Ça fait</div>
           <div style={{ ...T, fontWeight: 800, fontSize: 82, lineHeight: 1.1, maxWidth: 960 }}>8 fois la distance de la course</div>
@@ -109,7 +109,25 @@ export const CarouselJ6: React.FC = () => {
       </AbsoluteFill>
     );
 
-  if (i === 4) {
+  if (i === 4)
+    return (
+      <AbsoluteFill style={{ backgroundColor: "black", gap: 6 }}>
+        <div style={{ flex: 1, overflow: "hidden" }}>
+          <Img src={img("cascade")} style={{ ...cover, objectPosition: "50% 62%", filter: "contrast(1.25) saturate(1.2) brightness(0.92)" }} />
+        </div>
+        <div style={{ flex: 1, overflow: "hidden" }}>
+          <Img src={img("casquette")} style={{ ...cover, objectPosition: "50% 55%" }} />
+        </div>
+        <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+          <div style={{ backgroundColor: "rgba(0,0,0,0.5)", padding: "24px 44px", borderRadius: 28 }}>
+            <div style={{ ...T, fontWeight: 800, fontSize: 76, lineHeight: 1.1, maxWidth: 900 }}>La Réunion comme terrain de jeu</div>
+          </div>
+        </AbsoluteFill>
+        <Page n={5} />
+      </AbsoluteFill>
+    );
+
+  if (i === 5) {
     const cell = (n: string, pos = "50% 50%") => (
       <div style={{ flex: 1, overflow: "hidden" }}>
         <Img src={img(n)} style={{ ...cover, objectPosition: pos }} />
@@ -125,18 +143,19 @@ export const CarouselJ6: React.FC = () => {
           {cell("foot", "50% 50%")}
           {cell("groupe-mer", "50% 60%")}
         </div>
+        <div style={{ flex: 1, display: "flex", gap: 6 }}>{cell("trio", "50% 70%")}</div>
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
           <div style={{ backgroundColor: "rgba(0,0,0,0.55)", padding: "26px 44px", borderRadius: 28, display: "flex", flexDirection: "column", alignItems: "center", gap: 8 }}>
             <div style={{ ...T, fontWeight: 800, fontSize: 84 }}>Jamais tout seul</div>
             <div style={{ ...T, fontWeight: 600, fontSize: 38 }}>Merci à tous ceux qui ont couru avec moi</div>
           </div>
         </AbsoluteFill>
-        <Page n={5} />
+        <Page n={6} />
       </AbsoluteFill>
     );
   }
 
-  if (i === 5)
+  if (i === 6)
     return (
       <AbsoluteFill>
         <Img src={img("epuise")} style={{ ...cover, objectPosition: "50% 30%" }} />
@@ -144,7 +163,7 @@ export const CarouselJ6: React.FC = () => {
         <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-end", paddingBottom: tall ? 300 : 120 }}>
           <div style={{ ...T, fontWeight: 800, fontSize: 84, lineHeight: 1.1, maxWidth: 940 }}>Et des jours où j’en pouvais plus</div>
         </AbsoluteFill>
-        <Page n={6} />
+        <Page n={7} />
       </AbsoluteFill>
     );
 
@@ -156,7 +175,7 @@ export const CarouselJ6: React.FC = () => {
         <Img src={img("affiche-seule")} style={{ height: tall ? 1150 : 860, borderRadius: 18, boxShadow: "0 12px 40px rgba(0,0,0,0.5)" }} />
         <div style={{ ...T, fontWeight: 600, fontSize: 44 }}>26 km · 560 m D+ · Saint-Leu</div>
       </AbsoluteFill>
-      <Page n={7} />
+      <Page n={8} />
     </AbsoluteFill>
   );
 };

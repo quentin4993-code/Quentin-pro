@@ -16,6 +16,7 @@ import { Run6, R6_FRAMES } from "./tiktok/Run6";
 import { J17, J17_FRAMES } from "./tiktok/J17";
 import { CoverSimple } from "./tiktok/CoverSimple";
 import { CarouselJ6 } from "./tiktok/CarouselJ6";
+import { CarouselJ6B } from "./tiktok/CarouselJ6B";
 import { Episode, episodeFrames } from "./tiktok/Episode";
 import { EP as EP_J16 } from "./tiktok/j16.data";
 import { EP as EP_J14 } from "./tiktok/j14.data";
@@ -98,8 +99,10 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ8Dur" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-dur.jpg", big: "C’était trop dur", small: "J-8 · 12 km à 5h30", top: 150, bigSize: 120 }} />
       <Still id="CouvJ8Falaise2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-falaise2.jpg", big: "Plus que 8 jours", small: "dernière sortie longue · 12 km", top: 250, bigSize: 124 }} />
       <Still id="CouvJ8Pont" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-pont.jpg", big: "Dernière sortie longue", small: "J-8 avant mon premier trail", top: 250, bigSize: 110 }} />
-      <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={7} fps={30} width={1080} height={1350} />
-      <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={7} fps={30} width={1080} height={1920} />
+      <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
+      <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
+      <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
+      <Composition id="CarJ6BTikTok" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Still id="CouvJ17Drone" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j17-drone.jpg", big: "Mon premier trail", small: "J-17 · 26 km", top: 330, bigSize: 128 }} />
       <Still id="CouvJ17Chaise" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j17-chaise.jpg", big: "De 18 à 26 km", small: "J-17", top: 1300, bigSize: 120 }} />
       <Composition id="J17" component={J17} durationInFrames={J17_FRAMES} fps={FPS} width={1080} height={1920} />
