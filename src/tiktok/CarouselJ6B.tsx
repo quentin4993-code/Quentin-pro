@@ -14,12 +14,12 @@ type Slide = { photo: string; pos?: string; filter?: string; kicker: string; big
 const SLIDES: Slide[] = [
   { photo: "sommet", pos: "50% 55%", kicker: "J-6 avant mon premier trail", big: "Ma prépa en chiffres", bigSize: 112 },
   { photo: "piste-dos", pos: "50% 45%", kicker: "En 6 semaines, j’ai couru", big: "227 km", bigSize: 220, caption: "soit 8 fois la distance de la course" },
-  { photo: "nuages", pos: "50% 70%", kicker: "J’ai grimpé", big: "6 048 m", bigSize: 220, caption: "de D+ : presque 2 fois le Piton des Neiges depuis la mer" },
+  { photo: "nuages", pos: "50% 70%", kicker: "J’ai grimpé", big: "6 048 m", bigSize: 220, caption: "de D+ : 10 fois le dénivelé de la course" },
   { photo: "epuise", pos: "50% 25%", kicker: "Je me suis entraîné", big: "36 h", bigSize: 240, caption: "et certains jours, j’en pouvais plus" },
   { photo: "cascade", pos: "50% 55%", filter: "contrast(1.25) saturate(1.2) brightness(0.9)", kicker: "Ma plus grosse semaine", big: "41 km", bigSize: 220, caption: "8 h 31 d’effort, du 26 octobre au 1er novembre" },
   { photo: "groupe-mer", pos: "50% 55%", kicker: "Et surtout", big: "jamais tout seul", bigSize: 120, caption: "merci à tous ceux qui ont couru avec moi" },
   { photo: "casquette", pos: "50% 55%", kicker: "Il reste", big: "6 jours", bigSize: 200, caption: "repos, étirements, bonne nutrition" },
-  { photo: "trio", pos: "50% 45%", kicker: "Rendez-vous le 6 décembre", big: "26 km", bigSize: 200, caption: "560 m de D+ · Leu Trail des Musées" },
+  { photo: "affiche", pos: "50% 30%", kicker: "Rendez-vous le 6 décembre", big: "26 km", bigSize: 200, caption: "560 m de D+ · Leu Trail des Musées · Saint-Leu" },
 ];
 
 export const CarouselJ6B: React.FC = () => {

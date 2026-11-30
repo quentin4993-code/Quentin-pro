@@ -305,3 +305,4 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Photos dans `public/car-j6/` (non versionnées : photos de personnes). Livré : `out/carrousel-J6/J6-Insta-1..7.jpg` et `J6-TikTok-1..7.jpg`.
 - Carrousel J-6 V1 mis à jour avec 3 nouvelles photos (sommet croix du Grand Bénare en couverture, mer de nuages, cascade) → 8 diapos (ajout « La Réunion comme terrain de jeu »).
 - Version B (« fais autre chose pour voir ») : `src/tiktok/CarouselJ6B.tsx` (`CarJ6BInsta` / `CarJ6BTikTok`), un grand chiffre par photo en bas à gauche + petit trait orange Strava : 227 km · 6 048 m (≈ 2× le Piton des Neiges) · 36 h · 41 km (plus grosse semaine) · jamais tout seul · 6 jours · 26 km. Livré : `out/carrousel-J6-B/`.
+- Version B retenue par Quentin. Comparatif D+ changé : « 10 fois le dénivelé de la course » (6 048 / 560 ≈ 10,8) au lieu du Piton des Neiges ; dernière diapo = affiche (comme sur sa capture).
