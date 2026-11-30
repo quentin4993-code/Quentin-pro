@@ -10,9 +10,9 @@ const img = (n: string) => staticFile(`car-j6/${n}.jpg`);
 const ORANGE = "#FC5200";
 const N = 8;
 
-type Slide = { photo: string; pos?: string; filter?: string; kicker: string; big: string; bigSize?: number; caption?: string };
+type Slide = { photo: string; pos?: string; filter?: string; kicker: string; big: string; bigSize?: number; caption?: string; top?: boolean };
 const SLIDES: Slide[] = [
-  { photo: "sommet", pos: "50% 55%", kicker: "J-6 avant mon premier trail", big: "Ma prépa en chiffres", bigSize: 112 },
+  { photo: "sommet", pos: "50% 55%", kicker: "J-6", big: "Il me reste 6 jours pour être capable de courir 26 km", bigSize: 92, caption: "Ma prépa en chiffres", top: true },
   { photo: "piste-dos", pos: "50% 45%", kicker: "En 6 semaines, j’ai couru", big: "227 km", bigSize: 220, caption: "soit 8 fois la distance de la course" },
   { photo: "nuages", pos: "50% 70%", kicker: "J’ai grimpé", big: "6 048 m", bigSize: 220, caption: "de D+ : 10 fois le dénivelé de la course" },
   { photo: "epuise", pos: "50% 25%", kicker: "Je me suis entraîné", big: "36 h", bigSize: 240, caption: "et certains jours, j’en pouvais plus" },
@@ -30,8 +30,8 @@ export const CarouselJ6B: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
       <Img src={img(s.photo)} style={{ ...cover, objectPosition: s.pos, filter: s.filter }} />
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.25) 60%, rgba(0,0,0,0.78) 100%)" }} />
-      <AbsoluteFill style={{ justifyContent: "flex-end", padding: `0 70px ${tall ? 330 : 110}px 70px` }}>
+      <AbsoluteFill style={{ background: s.top ? "linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 45%)" : "linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.25) 60%, rgba(0,0,0,0.78) 100%)" }} />
+      <AbsoluteFill style={{ justifyContent: s.top ? "flex-start" : "flex-end", padding: s.top ? `${tall ? 240 : 90}px 70px 0 70px` : `0 70px ${tall ? 330 : 110}px 70px` }}>
         <div style={{ width: 90, height: 10, borderRadius: 5, backgroundColor: ORANGE, marginBottom: 26 }} />
         <div style={{ ...T, fontWeight: 600, fontSize: 46 }}>{s.kicker}</div>
         <div style={{ ...T, fontWeight: 800, fontSize: s.bigSize ?? 160, lineHeight: 1, letterSpacing: -3, margin: "8px 0 14px" }}>{s.big}</div>
