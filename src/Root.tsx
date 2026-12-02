@@ -103,6 +103,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ8Pont" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-pont.jpg", big: "Dernière sortie longue", small: "J-8 avant mon premier trail", top: 250, bigSize: 110 }} />
       <Still id="CouvJ4Piste" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-piste.jpg", big: "Reprise après la tempête", small: "J-4 · 5 km sur la piste", top: 230, bigSize: 104 }} />
       <Still id="CouvJ4Ciel" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-ciel.jpg", big: "Suis-je prêt ?", small: "J-4 avant mon premier trail", top: 230, bigSize: 124 }} />
+      <Still id="CouvJ4PhotoPret" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-photo.jpg", big: "Suis-je prêt ?", small: "J-4 avant mon premier trail", top: 260, bigSize: 130 }} />
+      <Still id="CouvJ4PhotoTempete" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-photo.jpg", big: "Reprise après la tempête", small: "J-4 · 5 km sur la piste", top: 170, bigSize: 104 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
