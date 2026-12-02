@@ -307,3 +307,9 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Version B (« fais autre chose pour voir ») : `src/tiktok/CarouselJ6B.tsx` (`CarJ6BInsta` / `CarJ6BTikTok`), un grand chiffre par photo en bas à gauche + petit trait orange Strava : 227 km · 6 048 m (≈ 2× le Piton des Neiges) · 36 h · 41 km (plus grosse semaine) · jamais tout seul · 6 jours · 26 km. Livré : `out/carrousel-J6-B/`.
 - Version B retenue par Quentin. Comparatif D+ changé : « 10 fois le dénivelé de la course » (6 048 / 560 ≈ 10,8) au lieu du Piton des Neiges ; dernière diapo = affiche (comme sur sa capture).
 - Couverture du carrousel B : phrase de la série « J-6 · Il me reste 6 jours pour être capable de courir 26 km » + « Ma prépa en chiffres », texte en haut dans le ciel (visage dégagé).
+
+### J-4 — V1 (02/12/2026) — reprise sur la piste après la tempête
+- Rushes dans une Release **brouillon** `jour-4` (même tag que l'ancien Jour 4) : téléchargés via `gh api … releases/assets/<id>` (Accept octet-stream).
+- Histoire : « Il me reste 4 jours » → programme piste d'athlé 4-5 km → garder l'activation des jambes, reprendre gentiment sans forcer → montage course muet (pieds, selfies piste) → « 5 km terminés, ça fait du bien » → tempête hier → (plan muet : il boit) → « plus ça arrive, plus je me demande si je suis prêt… dans 4 jours je prends le départ de mon premier trail officiel » → abonnez-vous jusqu'à la ligne de départ → stade muet + S'abonner.
+- Coupés : « à allure » (incompréhensible), « Là ça fait deux jours… » + passage EF (redites), « euh » ×4, « de… de », blancs. Re-transcription OK.
+- Générateur : scratchpad `j4/gen.py` (sous-titres multi-coupes). Livré : `out/J4-Piste-V1.mp4` (~34 Mo, 52 s), couvertures `Couverture-J4-Piste.jpg` (« Reprise après la tempête ») / `Couverture-J4-Ciel.jpg` (« Suis-je prêt ? »).

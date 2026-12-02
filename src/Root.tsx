@@ -26,6 +26,7 @@ import { EP as EP_J11 } from "./tiktok/j11.data";
 import { EP as EP_J10 } from "./tiktok/j10.data";
 import { EP as EP_J9 } from "./tiktok/j9.data";
 import { EP as EP_J8 } from "./tiktok/j8.data";
+import { EP as EP_J4 } from "./tiktok/j4.data";
 import { J15, J15_FRAMES } from "./tiktok/J15";
 import { FPS, totalFrames } from "./tiktok/types";
 import { Cover } from "./tiktok/Cover";
@@ -72,6 +73,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="J10" component={Episode} durationInFrames={episodeFrames(EP_J10)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J10 }} />
       <Composition id="J9" component={Episode} durationInFrames={episodeFrames(EP_J9)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J9 }} />
       <Composition id="J8" component={Episode} durationInFrames={episodeFrames(EP_J8)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J8 }} />
+      <Composition id="J4" component={Episode} durationInFrames={episodeFrames(EP_J4)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J4 }} />
       <Composition id="J11" component={Episode} durationInFrames={episodeFrames(EP_J11)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J11 }} />
       <Composition id="J12" component={Episode} durationInFrames={episodeFrames(EP_J12)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J12 }} />
       <Composition id="J13" component={Episode} durationInFrames={episodeFrames(EP_J13)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J13 }} />
@@ -99,6 +101,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ8Dur" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-dur.jpg", big: "C’était trop dur", small: "J-8 · 12 km à 5h30", top: 150, bigSize: 120 }} />
       <Still id="CouvJ8Falaise2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-falaise2.jpg", big: "Plus que 8 jours", small: "dernière sortie longue · 12 km", top: 250, bigSize: 124 }} />
       <Still id="CouvJ8Pont" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j8-pont.jpg", big: "Dernière sortie longue", small: "J-8 avant mon premier trail", top: 250, bigSize: 110 }} />
+      <Still id="CouvJ4Piste" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-piste.jpg", big: "Reprise après la tempête", small: "J-4 · 5 km sur la piste", top: 230, bigSize: 104 }} />
+      <Still id="CouvJ4Ciel" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-ciel.jpg", big: "Suis-je prêt ?", small: "J-4 avant mon premier trail", top: 230, bigSize: 124 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
