@@ -109,6 +109,9 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ4PhotoTempete" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j4-photo.jpg", big: "Reprise après la tempête", small: "J-4 · 5 km sur la piste", top: 170, bigSize: 104 }} />
       <Still id="CouvJ2Tortue" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-tortue.jpg", big: "Une tortue en plein run", small: "J-2 · dernière sortie au Cap", top: 230, bigSize: 104 }} />
       <Still id="CouvJ2Cap" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-cap.jpg", big: "Dernière sortie", small: "J-2 avant mon premier trail", top: 230, bigSize: 124 }} />
+      <Still id="CouvJ2Tortue2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-tortue2.jpg", big: "Une tortue en plein run", small: "J-2 · Cap La Houssaye", top: 230, bigSize: 104 }} />
+      <Still id="CouvJ2Selfie" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-selfie.jpg", big: "Dernière sortie", small: "J-2 avant mon premier trail", top: 200, bigSize: 124 }} />
+      <Still id="CouvJ2Couchant" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-couchant.jpg", big: "Dauphins et tortues", small: "J-2 · ma dernière sortie", top: 200, bigSize: 112 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
