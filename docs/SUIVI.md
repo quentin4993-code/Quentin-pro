@@ -314,3 +314,8 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Coupés : « à allure » (incompréhensible), « Là ça fait deux jours… » + passage EF (redites), « euh » ×4, « de… de », blancs. Re-transcription OK.
 - Générateur : scratchpad `j4/gen.py` (sous-titres multi-coupes). Livré : `out/J4-Piste-V1.mp4` (~34 Mo, 52 s), couvertures `Couverture-J4-Piste.jpg` (« Reprise après la tempête ») / `Couverture-J4-Ciel.jpg` (« Suis-je prêt ? »).
 - Couvertures J-4 avec la photo de Quentin sur la piste (envoyée) : `Couverture-J4-PhotoPret.jpg` (« Suis-je prêt ? ») / `Couverture-J4-PhotoTempete.jpg`.
+
+### J-2 — V1 (04/12/2026) — dernière sortie au Cap La Houssaye, tortues
+- 30 rushes (9446-9488). Gardés : intro « Il me reste 2 jours », « dernière sortie du programme », 4-5 km tranquille, « C'est parti, let's go », dauphins « exceptionnel », Cap La Houssaye meilleur endroit dauphins/tortues, et la réaction aux tortues (« Regarde-moi ça ! C'est beau ! Incroyable ! ») gardée avec le son (moment fort) sur les plans de tortue recadrés ×1,8.
+- Son coupé : route sous la falaise, selfie course, couchant, mer, plans de fin. Écartés : plans de mer sans intérêt, « Bonsoir », passants, « ça ça ça », « pa pa pa », hallucinations whisper.
+- Générateur : scratchpad `j2/gen.py`. Livré : `out/J2-Tortues-V1.mp4` (~26 Mo, 41 s), couvertures `Couverture-J2-Tortue.jpg` / `Couverture-J2-Cap.jpg`.
