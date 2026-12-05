@@ -329,3 +329,7 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Rushes ajoutés à la Release `jour-1` (9492-9504). Histoire : « Demain je cours mon premier trail officiel de 26 km et 600 de D+ » → « aujourd'hui je cherche mon premier dossard » → direction Saint-Leu, Leclerc Portail partenaire → montage muet (parking, galerie, retrait, file, bénévole) → « le dossard est récupéré, numéro 26184, ils sont beaux » → t-shirt (le laver, courir avec demain) → « rendez-vous à demain » → fin muette sur le dossard + S'abonner.
 - Prises selfie en voiture (9502) **en miroir** : retournées (hflip) pour que le dossard se lise à l'endroit. Écartés : doublons 9495/9503/9504, « euh », bruit de sac plastique.
 - Livré : `out/J1-Dossard-V1.mp4` (~28 Mo, 41 s), couvertures `Couverture-J1-Dossard.jpg` (« J'ai mon dossard ! ») / `Couverture-J1-Dossard2.jpg` (« Demain, c'est le jour J »).
+
+### Carrousel J-1 « Mon sac pour demain » (05/12/2026)
+- 3 photos de Quentin (tenue + dossard, eau/énergie, accessoires) → 5 diapos (`src/tiktok/CarouselJ1.tsx`, `CarJ1Insta` 1080×1350 / `CarJ1TikTok` 1080×1920) : couverture 3 photos + « Mon sac pour demain », puis 1 diapo par photo (photo entière sans recadrage sur fond flouté + liste du matériel), fin sur le dossard « Rendez-vous demain ». Style du carrousel J-6 B (Inter, trait orange).
+- Photos dans `public/car-j1/` (non versionnées). Livré : `out/carrousel-J1/`.

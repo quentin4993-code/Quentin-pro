@@ -17,6 +17,7 @@ import { J17, J17_FRAMES } from "./tiktok/J17";
 import { CoverSimple } from "./tiktok/CoverSimple";
 import { CarouselJ6 } from "./tiktok/CarouselJ6";
 import { CarouselJ6B } from "./tiktok/CarouselJ6B";
+import { CarouselJ1 } from "./tiktok/CarouselJ1";
 import { Episode, episodeFrames } from "./tiktok/Episode";
 import { EP as EP_J16 } from "./tiktok/j16.data";
 import { EP as EP_J14 } from "./tiktok/j14.data";
@@ -120,6 +121,8 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6BTikTok" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1920} />
+      <Composition id="CarJ1Insta" component={CarouselJ1} durationInFrames={5} fps={30} width={1080} height={1350} />
+      <Composition id="CarJ1TikTok" component={CarouselJ1} durationInFrames={5} fps={30} width={1080} height={1920} />
       <Still id="CouvJ17Drone" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j17-drone.jpg", big: "Mon premier trail", small: "J-17 · 26 km", top: 330, bigSize: 128 }} />
       <Still id="CouvJ17Chaise" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j17-chaise.jpg", big: "De 18 à 26 km", small: "J-17", top: 1300, bigSize: 120 }} />
       <Composition id="J17" component={J17} durationInFrames={J17_FRAMES} fps={FPS} width={1080} height={1920} />
