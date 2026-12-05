@@ -28,6 +28,7 @@ import { EP as EP_J9 } from "./tiktok/j9.data";
 import { EP as EP_J8 } from "./tiktok/j8.data";
 import { EP as EP_J4 } from "./tiktok/j4.data";
 import { EP as EP_J2 } from "./tiktok/j2.data";
+import { EP as EP_J1 } from "./tiktok/j1.data";
 import { J15, J15_FRAMES } from "./tiktok/J15";
 import { FPS, totalFrames } from "./tiktok/types";
 import { Cover } from "./tiktok/Cover";
@@ -76,6 +77,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="J8" component={Episode} durationInFrames={episodeFrames(EP_J8)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J8 }} />
       <Composition id="J4" component={Episode} durationInFrames={episodeFrames(EP_J4)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J4 }} />
       <Composition id="J2" component={Episode} durationInFrames={episodeFrames(EP_J2)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J2 }} />
+      <Composition id="J1" component={Episode} durationInFrames={episodeFrames(EP_J1)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J1 }} />
       <Composition id="J11" component={Episode} durationInFrames={episodeFrames(EP_J11)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J11 }} />
       <Composition id="J12" component={Episode} durationInFrames={episodeFrames(EP_J12)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J12 }} />
       <Composition id="J13" component={Episode} durationInFrames={episodeFrames(EP_J13)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J13 }} />
@@ -112,6 +114,8 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ2Tortue2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-tortue2.jpg", big: "Une tortue en plein run", small: "J-2 · Cap La Houssaye", top: 230, bigSize: 104 }} />
       <Still id="CouvJ2Selfie" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-selfie.jpg", big: "Dernière sortie", small: "J-2 avant mon premier trail", top: 200, bigSize: 124 }} />
       <Still id="CouvJ2Couchant" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-couchant.jpg", big: "Dauphins et tortues", small: "J-2 · ma dernière sortie", top: 200, bigSize: 112 }} />
+      <Still id="CouvJ1Dossard" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j1-dossard2.jpg", big: "J’ai mon dossard !", small: "J-1 · demain, 26 km", top: 200, bigSize: 120 }} />
+      <Still id="CouvJ1Dossard2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j1-dossard3.jpg", big: "Demain, c’est le jour J", small: "J-1 · dossard 26184", top: 200, bigSize: 104 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
