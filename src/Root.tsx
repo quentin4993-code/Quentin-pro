@@ -123,6 +123,7 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ0Depart" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j0-depart-v.jpg", big: "Mon premier trail", small: "26 km · le documentaire", top: 230, bigSize: 124 }} />
       <Still id="CouvJ0Arrivee" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j0-arrivee-v.jpg", big: "De 4h30 à l’arrivée", small: "Mon premier trail · 26 km", top: 230, bigSize: 108 }} />
       <Still id="CouvJ0DepartH" component={CoverSimple} width={1920} height={1080} defaultProps={{ img: "covers/j0-depart-h.jpg", big: "Mon premier trail", small: "26 km · le documentaire", top: 90, bigSize: 130 }} />
+      <Still id="CouvJ0Medaille" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j0-medaille-v.jpg", big: "Mon premier trail", small: "26 km · le documentaire", top: 200, bigSize: 124 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
