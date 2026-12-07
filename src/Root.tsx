@@ -120,6 +120,9 @@ export const RemotionRoot: React.FC = () => {
       <Still id="CouvJ2Couchant" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j2-couchant.jpg", big: "Dauphins et tortues", small: "J-2 · ma dernière sortie", top: 200, bigSize: 112 }} />
       <Still id="CouvJ1Dossard" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j1-dossard2.jpg", big: "J’ai mon dossard !", small: "J-1 · demain, 26 km", top: 200, bigSize: 120 }} />
       <Still id="CouvJ1Dossard2" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j1-dossard3.jpg", big: "Demain, c’est le jour J", small: "J-1 · dossard 26184", top: 200, bigSize: 104 }} />
+      <Still id="CouvJ0Depart" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j0-depart-v.jpg", big: "Mon premier trail", small: "26 km · le documentaire", top: 230, bigSize: 124 }} />
+      <Still id="CouvJ0Arrivee" component={CoverSimple} width={1080} height={1920} defaultProps={{ img: "covers/j0-arrivee-v.jpg", big: "De 4h30 à l’arrivée", small: "Mon premier trail · 26 km", top: 230, bigSize: 108 }} />
+      <Still id="CouvJ0DepartH" component={CoverSimple} width={1920} height={1080} defaultProps={{ img: "covers/j0-depart-h.jpg", big: "Mon premier trail", small: "26 km · le documentaire", top: 90, bigSize: 130 }} />
       <Composition id="CarJ6Insta" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1350} />
       <Composition id="CarJ6TikTok" component={CarouselJ6} durationInFrames={8} fps={30} width={1080} height={1920} />
       <Composition id="CarJ6BInsta" component={CarouselJ6B} durationInFrames={8} fps={30} width={1080} height={1350} />
