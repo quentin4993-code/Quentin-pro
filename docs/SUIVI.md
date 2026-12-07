@@ -333,3 +333,9 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 ### Carrousel J-1 « Mon sac pour demain » (05/12/2026)
 - 3 photos de Quentin (tenue + dossard, eau/énergie, accessoires) → 5 diapos (`src/tiktok/CarouselJ1.tsx`, `CarJ1Insta` 1080×1350 / `CarJ1TikTok` 1080×1920) : couverture 3 photos + « Mon sac pour demain », puis 1 diapo par photo (photo entière sans recadrage sur fond flouté + liste du matériel), fin sur le dossard « Rendez-vous demain ». Style du carrousel J-6 B (Inter, trait orange).
 - Photos dans `public/car-j1/` (non versionnées). Livré : `out/carrousel-J1/`.
+
+### Jour J — Documentaire V1 (07/12/2026)
+- 53 rushes (Release `jour-0`, DJI Osmo 4h20 → 9h32 + iPhone), renommés `d_HHMMSS` / `i_NNNN`, remis dans l'ordre de la journée (heure du nom DJI + ordre d'export iPhone).
+- `src/tiktok/Doc.tsx` + `j0.data.ts` (généré par scratchpad `j0/gen.py`) : 35 plans verticaux découpés dans la 4K (aucun zoom), plans iPhone tenus de côté remis droits (transpose=2), son coupé sauf paroles et moments forts (« T'es prêt ou pas ? », compte à rebours du départ en gros chiffres, « il casse les pattes le sable », « allez allez », Km 10, Km 17, le gars en chaussures de paddle, « il reste 5 km », « Allez Quentin ! », arrivée).
+- Frigo : date « Dimanche 6 décembre 2026 » en haut à gauche dès le noir, « 4h30 · Saint-Paul » apparaît quand la lumière du frigo s'allume (1,65 s). Repères sobres : 5h00 Direction Saint-Leu, 5h24 Saint-Leu, 6h00 Le départ, Km 10, Km 17, Km 21, L'arrivée.
+- 2 min 17. Livré : `out/J0-Documentaire-V1.mp4` (< 50 Mo).

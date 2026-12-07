@@ -15,6 +15,7 @@ import { Genoux, GN_FRAMES } from "./tiktok/Genoux";
 import { Run6, R6_FRAMES } from "./tiktok/Run6";
 import { J17, J17_FRAMES } from "./tiktok/J17";
 import { CoverSimple } from "./tiktok/CoverSimple";
+import { Doc, DOC_FRAMES } from "./tiktok/Doc";
 import { CarouselJ6 } from "./tiktok/CarouselJ6";
 import { CarouselJ6B } from "./tiktok/CarouselJ6B";
 import { CarouselJ1 } from "./tiktok/CarouselJ1";
@@ -79,6 +80,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="J4" component={Episode} durationInFrames={episodeFrames(EP_J4)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J4 }} />
       <Composition id="J2" component={Episode} durationInFrames={episodeFrames(EP_J2)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J2 }} />
       <Composition id="J1" component={Episode} durationInFrames={episodeFrames(EP_J1)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J1 }} />
+      <Composition id="Doc" component={Doc} durationInFrames={DOC_FRAMES} fps={FPS} width={1080} height={1920} />
       <Composition id="J11" component={Episode} durationInFrames={episodeFrames(EP_J11)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J11 }} />
       <Composition id="J12" component={Episode} durationInFrames={episodeFrames(EP_J12)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J12 }} />
       <Composition id="J13" component={Episode} durationInFrames={episodeFrames(EP_J13)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J13 }} />
