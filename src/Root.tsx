@@ -81,6 +81,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition id="J2" component={Episode} durationInFrames={episodeFrames(EP_J2)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J2 }} />
       <Composition id="J1" component={Episode} durationInFrames={episodeFrames(EP_J1)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J1 }} />
       <Composition id="Doc" component={Doc} durationInFrames={DOC_FRAMES} fps={FPS} width={1080} height={1920} />
+      <Composition id="DocPaysage" component={Doc} durationInFrames={DOC_FRAMES} fps={FPS} width={1920} height={1080} />
       <Composition id="J11" component={Episode} durationInFrames={episodeFrames(EP_J11)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J11 }} />
       <Composition id="J12" component={Episode} durationInFrames={episodeFrames(EP_J12)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J12 }} />
       <Composition id="J13" component={Episode} durationInFrames={episodeFrames(EP_J13)} fps={FPS} width={1080} height={1920} defaultProps={{ ep: EP_J13 }} />
