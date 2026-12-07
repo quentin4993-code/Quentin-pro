@@ -340,3 +340,4 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Frigo : date « Dimanche 6 décembre 2026 » en haut à gauche dès le noir, « 4h30 · Saint-Paul » apparaît quand la lumière du frigo s'allume (1,65 s). Repères sobres : 5h00 Direction Saint-Leu, 5h24 Saint-Leu, 6h00 Le départ, Km 10, Km 17, Km 21, L'arrivée.
 - 2 min 17. Livré : `out/J0-Documentaire-V1.mp4` (< 50 Mo).
 - **V2 paysage** (« garde les images en paysage ») : composition `DocPaysage` 1920×1080, chaque plan en image entière (`seg_XX_h.mp4`), date/heure en haut à gauche, sous-titres en bas. Livré : `out/J0-Documentaire-Paysage-V2.mp4`.
+- **V3 paysage** : fin remplacée par les 2 nouveaux rushs (Release brouillon `jour-0`) : IMG_3261 (passage de l'arche filmé par un proche, « L'arrivée ») puis dji 09:32 recoupé, son d'ambiance gardé. Livré : `out/J0-Documentaire-Paysage-V3.mp4`.
