@@ -68,3 +68,5 @@ Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 2 s�
 - **Finisher cardio** : 15 min tapis incliné (pente 8-10 %, 5,5-6 km/h, marche rapide).
 
 **Retour à me donner dimanche** : poids, sensations (jambes, fatigue), allures Strava des séances.
+
+**PDF détaillé** (demandé le 11/12) : chaque semaine = `plan/semaine-N.json` → `python3 tools/plan/make_pdf.py plan/semaine-N.json` → `out/plan/Semaine-N.pdf` (couverture, semaine en un coup d'œil, allures, fiches exercices avec dessins début/fin + séries/repos/charge + consignes + erreurs, sorties avec frise des blocs, nutrition, carnet de charges à remplir). Exercices et dessins : `tools/plan/exercices.py`.
