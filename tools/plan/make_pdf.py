@@ -58,22 +58,37 @@ def build(w):
     P.append(page(f'''<h2>La semaine en un coup d'œil</h2><table class="week">{rows}</table>
       <h2>Tes allures</h2><table class="zones"><tr><th>Zone</th><th>Allure</th><th>Comment la reconnaître</th></tr>{zones}</table>
       <div class="note">{e(w["regle"])}</div>'''))
+    if w.get("glossaire"):
+        gl = "".join(f'<div class="gl"><b>{e(a)}</b><p>{e(b)}</p></div>' for a, b in w["glossaire"])
+        P.append(page(f'<div class="sh"><div class="bar"></div><p class="kick">Pour tout comprendre</p><h2>Les mots du coach, expliqués</h2></div><div class="glg">{gl}</div>'))
     # 3. séances salle
     for s in w["salle"]:
         items = s["exercices"]
         first = f'''<div class="sh"><div class="bar"></div><p class="kick">Keep Cool · {e(s["jour"])}</p><h2>{e(s["titre"])}</h2>
           <p class="sub">{e(s["duree"])} · {e(s["but"])}</p>
           <div class="steps">{"".join(f"<span>{i+1}. {e(EX[it['ex']]['nom'])}</span>" for i, it in enumerate(items))}</div></div>'''
+        if s.get("deroule"):
+            first += '<div class="coach"><h4>Ta séance, étape par étape</h4><ol>' + "".join(f"<li>{e(x)}</li>" for x in s["deroule"]) + "</ol>"
+            if w.get("charge_info"): first += f'<p class="ci">{e(w["charge_info"])}</p>'
+            first += "</div>"
         cards = [card(it, i + 1) for i, it in enumerate(items)]
-        # 3 fiches par page (la 1re page a l'en-tête : 2 fiches)
-        chunks = [cards[:2]] + [cards[i:i + 3] for i in range(2, len(cards), 3)]
+        # 3 fiches par page ; la 1re page (en-tête + déroulé) n'en a qu'une
+        n1 = 1 if s.get("deroule") else 2
+        chunks = [cards[:n1]] + [cards[i:i + 3] for i in range(n1, len(cards), 3)]
         for k, ch in enumerate(chunks):
             P.append(page((first if k == 0 else "") + "".join(ch)))
-    # 4. courses
-    runs = "".join(f'''<section class="run"><div class="run-h"><span class="day">{e(r["jour"])}</span><h3>{e(r["titre"])}</h3>
+    # 4. courses : une page par sortie, comme un coach à côté de toi
+    for k, r in enumerate(w["courses"]):
+        head = f'<div class="sh"><div class="bar"></div><p class="kick">Course à pied · sortie {k+1}/{len(w["courses"])}</p></div>' 
+        steps = "".join(f'<tr><td class="tt">{e(a)}</td><td><b>{e(b)}</b><br>{e(c)}</td></tr>' for a, b, c in r.get("etapes", []))
+        box = lambda t, v, cls="": f'<div class="cb {cls}"><h4>{t}</h4><p>{e(v)}</p></div>' if v else ""
+        P.append(page(f'''{head}<section class="run"><div class="run-h"><span class="day">{e(r["jour"])}</span><h3>{e(r["titre"])}</h3>
         <span class="dur">{e(r["duree"])}</span></div>{timeline(r["blocs"])}
-        <p><b>Déroulé :</b> {e(r["deroule"])}</p><p><b>Allure :</b> {e(r["allure"])}</p><p class="tip">{e(r["conseil"])}</p></section>''' for r in w["courses"])
-    P.append(page(f'<div class="sh"><div class="bar"></div><p class="kick">Course à pied · extérieur</p><h2>Les {len(w["courses"])} sorties de la semaine</h2></div>{runs}'))
+        {box("Avant de partir", r.get("avant", ""))}
+        <h4 class="h4c">Le déroulé, minute par minute</h4><table class="steps-t">{steps}</table>
+        <div class="cbs">{box("Sur ta montre", r.get("montre", ""))}{box("Ce que tu dois ressentir", r.get("sensations", ""))}</div>
+        {box("Si ça ne va pas", r.get("si", ""), "warn")}
+        <p class="tip">💡 {e(r["conseil"])}</p></section>'''))
     # 5. nutrition + carnet
     nut = "".join(f"<li>{e(n)}</li>" for n in w["nutrition"])
     rowsj = ""
@@ -131,7 +146,7 @@ ol,ul{{margin:0;padding-left:5mm;line-height:1.4;font-size:9.3pt}} ul.bad{{color
 .run-h .dur{{margin-left:auto;font-weight:700}}
 .tl{{display:flex;height:9mm;border-radius:2mm;overflow:hidden;margin-bottom:1.5mm}} .tl-s{{color:#fff;font-size:8pt;font-weight:700;display:flex;align-items:center;justify-content:center;border-right:1px solid #fff}}
 .leg{{display:flex;gap:4mm;font-size:8pt;color:#6f6860;margin-bottom:2mm}} .run p{{margin:1.5mm 0;line-height:1.45}} .tip{{color:#3b3f57;font-weight:600}}
-.nut li{{margin-bottom:2mm}} .log td{{height:8mm}} .log2 td{{height:12mm}}
+.nut li{{margin-bottom:2mm}} .glg{{display:grid;grid-template-columns:1fr 1fr;gap:3mm}} .gl{{background:#fff;border:1px solid #eadfd4;border-radius:2.5mm;padding:3mm 3.5mm}} .gl b{{color:#3b3f57}} .gl p{{margin:1mm 0 0;font-size:9.2pt;line-height:1.4}} .coach{{background:#f6efe7;border-radius:3mm;padding:3.5mm 4.5mm;margin-bottom:4mm}} .coach ol{{font-size:9.5pt;line-height:1.45}} .coach .ci{{margin:2mm 0 0;font-size:9.3pt;font-weight:600;color:#3b3f57}} .steps-t td{{font-size:9.6pt;line-height:1.45;padding:2.2mm 2.5mm}} .steps-t td.tt{{width:30mm;font-weight:700;color:{ORANGE};white-space:nowrap}} .h4c{{margin-top:3mm}} .cbs{{display:flex;gap:3mm}} .cbs .cb{{flex:1}} .cb{{background:#f6efe7;border-radius:2.5mm;padding:2.5mm 3.5mm;margin:2mm 0}} .cb h4{{margin:0 0 1mm}} .cb p{{margin:0;font-size:9.4pt;line-height:1.45}} .cb.warn{{background:#fbe9e3}} .cb.warn h4{{color:#b23a1d}} .log td{{height:8mm}} .log2 td{{height:12mm}}
 '''
 
 def main():
