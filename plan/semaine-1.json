@@ -4,7 +4,7 @@
  "theme": "Reprise après le trail · on installe les habitudes à la salle",
  "objectif": "10 km en 55 min",
  "volume": "≈ 28 km",
- "intro": "Une semaine pour relancer la machine en douceur après les 26 km du Leu Trail. Les charges à la salle restent modérées : le but est d'apprendre les bons mouvements. Côté course, tout est facile sauf le fractionné du samedi.",
+ "intro": "Une semaine pour relancer la machine en douceur après les 26 km du Leu Trail. 3 séances à la salle : A (force), B (spécial coureur) et C (haut du corps, le mardi soir après le footing du matin). Les charges restent modérées : le but est d'apprendre les bons mouvements.",
  "jours": [
   {
    "jour": "Lundi",
@@ -15,10 +15,10 @@
   },
   {
    "jour": "Mardi",
-   "court": "Footing 35′",
-   "type": "course",
-   "titre": "Footing 35 min en endurance",
-   "detail": "6:45-7:15 /km, tu dois pouvoir parler"
+   "court": "Footing 35′ + Salle C",
+   "type": "double",
+   "titre": "Footing 35 min (matin) + Keep Cool · Séance C (soir)",
+   "detail": "Matin : footing facile 6:45-7:15 /km · Soir : haut du corps + gainage (≈ 45 min)"
   },
   {
    "jour": "Mercredi",
@@ -142,6 +142,65 @@
     "Rythme du mouvement : 2 secondes pour descendre, 1 seconde pour remonter. Souffle quand tu fais l'effort (en poussant ou en tirant).",
     "Après chaque exercice, note la charge utilisée dans le carnet (dernière page).",
     "Fin : 5 min d'étirements légers (cuisses, fessiers, dos, pectoraux) et bois."
+   ]
+  },
+  {
+   "lettre": "C",
+   "jour": "Mardi soir",
+   "titre": "Séance C · Haut du corps + gainage",
+   "duree": "≈ 45 min",
+   "but": "Muscler le haut du corps sans fatiguer les jambes, et un tronc solide pour bien courir",
+   "deroule": [
+    "Fais-la le soir, au moins 6 h après le footing du matin, avec un repas entre les deux.",
+    "Échauffement : 8 min de rameur facile + 10 grands cercles de bras + 10 pompes sur les genoux.",
+    "Pas d'exercice de jambes aujourd'hui : elles récupèrent du footing et préparent la séance B de jeudi.",
+    "Exercices dans l'ordre, toutes les séries d'un exercice avant de passer au suivant. Repos chronométré.",
+    "Rythme : 2 secondes pour descendre, 1 seconde pour pousser ou tirer. Souffle pendant l'effort.",
+    "Finis par 10 min de vélo facile pour bien récupérer, puis note tes charges dans le carnet."
+   ],
+   "exercices": [
+    {
+     "ex": "echauffement",
+     "series": "8 min",
+     "repos": "—",
+     "charge": "facile"
+    },
+    {
+     "ex": "rowing_assis",
+     "series": "3 × 12",
+     "repos": "1 min 15",
+     "charge": "30-40 kg"
+    },
+    {
+     "ex": "dev_epaules",
+     "series": "3 × 10",
+     "repos": "1 min 15",
+     "charge": "2 × 8-10 kg"
+    },
+    {
+     "ex": "pompes",
+     "series": "3 × 8-12",
+     "repos": "1 min",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "tirage_vertical",
+     "series": "3 × 10",
+     "repos": "1 min 15",
+     "charge": "40-50 kg"
+    },
+    {
+     "ex": "bird_dog",
+     "series": "3 × 10",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "planche",
+     "series": "3 × 45 s",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    }
    ]
   },
   {

@@ -2,7 +2,7 @@
 
 Quentin vient de finir son premier trail (Leu Trail des Musées, 26 km / 560 D+, 6 déc. 2026).
 Objectif suivant : **10 km le dimanche 31 janvier 2027** et **perdre du poids**.
-Abonnement salle **Keep Cool** (renforcement 2×/semaine). Plus de run social (arrêté le 11/12) : remplacé par une course normale le mercredi.
+Abonnement salle **Keep Cool** (renforcement **3×/semaine** depuis le 13/12 : A lundi, C mardi soir en double avec le footing du matin, B jeudi ; le vendredi reste un vrai repos). Plus de run social (arrêté le 11/12) : remplacé par une course normale le mercredi.
 
 Une nouvelle semaine est envoyée **chaque dimanche** (tâche programmée). Ce fichier garde toutes les semaines
 envoyées et les retours de Quentin, pour adapter la suite.
@@ -25,7 +25,7 @@ Objectif proposé : **10 km en 55 min (5:30 /km)**, à revoir après la semaine 
 | 6 | 18-24 janv. | Spécifique 10 km, dernière grosse séance |
 | 7 | 25-31 janv. | Affûtage, course le dimanche 31 |
 
-Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 2 séances Keep Cool + 1 jour de repos complet.
+Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 3 séances Keep Cool (A force tout le corps, B spécial coureur + cardio, C haut du corps + gainage) + 1 jour de repos complet.
 
 ## Les 5 règles pour perdre du poids sans abîmer la prépa
 1. Petit déficit seulement (environ 300-400 kcal/jour) : on ne court pas à jeun le ventre vide sur les séances dures.

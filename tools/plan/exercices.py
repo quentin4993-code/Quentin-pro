@@ -249,3 +249,55 @@ ex("echauffement", "Échauffement cardio (rameur ou vélo)", "Cœur, articulatio
    ["8 min à allure facile, en accélérant un peu les 2 dernières minutes.",
     "Puis 2 × 10 squats au poids du corps et 10 rotations de bras."],
    ["Sauter l'échauffement", "Partir trop fort"], [])
+
+# --- Séance C (haut du corps + gainage) -------------------------------------
+# Tirage horizontal assis (poulie basse)
+seatc = ("rect", 58, 150, 52, 10)
+c0 = dict(head=(86, 80), neck=(88, 96), sh=(90, 100), hip=(90, 148), k=(126, 138), f=(152, 160), k2=(122, 140), f2=(148, 162),
+          e=(112, 112), h=(134, 118), e2=(108, 114), h2=(130, 120))
+c1 = dict(c0); c1.update(e=(70, 118), h=(98, 126), e2=(66, 120), h2=(94, 128))
+ex("rowing_assis", "Tirage horizontal assis (poulie basse)", "Milieu du dos, arrière d'épaule, biceps",
+   ["Assis, pieds sur les cales, genoux légèrement fléchis, dos droit.",
+    "Bras tendus devant, tire la poignée vers le nombril.",
+    "Serre les omoplates à la fin du mouvement, coudes près du corps, 1 s de pause.",
+    "Reviens lentement bras tendus sans arrondir le dos."],
+   ["Se balancer d'avant en arrière", "Hausser les épaules", "Dos rond en avant"],
+   [(figure(c0, [seatc, ("line", 156, 150, 156, 172, 5, INK), ("line", 134, 118, 196, 150, 2)]), "Début"),
+    (figure(c1, [seatc, ("line", 156, 150, 156, 172, 5, INK), ("line", 98, 126, 196, 150, 2), ("arrow", 170, 100, 120, 100)]), "Fin")])
+
+# Développé épaules haltères assis
+benchc = ("rect", 76, 148, 46, 10)
+o0 = dict(head=(96, 76), neck=(96, 92), sh=(98, 96), hip=(96, 148), k=(130, 148), f=(134, 188), k2=(126, 150), f2=(128, 188),
+          e=(108, 116), h=(106, 92), e2=(102, 116), h2=(100, 92))
+o1 = dict(o0); o1.update(e=(104, 66), h=(104, 38), e2=(98, 66), h2=(98, 38))
+ex("dev_epaules", "Développé épaules haltères (assis)", "Épaules, triceps",
+   ["Assis sur un banc avec dossier droit, haltères à hauteur des oreilles, paumes vers l'avant.",
+    "Pousse les haltères vers le haut jusqu'à bras presque tendus.",
+    "Redescends lentement à hauteur des oreilles.",
+    "Garde le dos collé au dossier, abdos serrés."],
+   ["Cambrer le dos", "Descendre trop bas", "Taper les haltères en haut"],
+   [(figure(o0, [benchc, ("line", 80, 100, 80, 150, 6, "#d9d3cc"), ("db", 106, 88)]), "Début"),
+    (figure(o1, [benchc, ("line", 80, 100, 80, 150, 6, "#d9d3cc"), ("db", 104, 34), ("arrow", 150, 100, 150, 50)]), "Fin")])
+
+# Pompes
+q0 = dict(head=(162, 104), neck=(150, 110), sh=(148, 112), hip=(96, 140), k=(68, 162), f=(40, 186), e=(150, 150), h=(150, 186))
+q1 = dict(head=(164, 152), neck=(152, 158), sh=(150, 160), hip=(96, 170), k=(68, 178), f=(40, 186), e=(130, 168), h=(150, 186))
+ex("pompes", "Pompes", "Pectoraux, épaules, triceps, gainage",
+   ["Mains un peu plus larges que les épaules, corps gainé de la tête aux pieds.",
+    "Descends la poitrine près du sol, coudes à 45° du corps.",
+    "Pousse pour remonter bras tendus.",
+    "Trop dur ? Fais-les genoux au sol, en gardant le corps aligné."],
+   ["Fesses en l'air ou bassin qui tombe", "Coudes écartés à 90°", "Demi-mouvements"],
+   [(figure(q0), "Bras tendus"), (figure(q1, [("arrow", 185, 100, 185, 150)]), "En bas")])
+
+# Bird dog
+g0 = dict(head=(156, 120), neck=(142, 126), sh=(140, 128), hip=(80, 132), k=(84, 186), f=(54, 186), k2=(80, 186), f2=(50, 186),
+          e=(140, 158), h=(140, 186), e2=(136, 158), h2=(136, 186))
+g1 = dict(g0); g1.update(e=(168, 124), h=(194, 120), k=(48, 130), f=(14, 128))
+ex("bird_dog", "Bird dog", "Gainage, bas du dos, fessiers (protège le dos du coureur)",
+   ["À quatre pattes, mains sous les épaules, genoux sous les hanches, dos plat.",
+    "Tends en même temps un bras devant et la jambe opposée derrière.",
+    "Tiens 2 secondes sans bouger le bassin, comme si un verre d'eau était posé sur ton dos.",
+    "Reviens et change de côté (1 + 1 = 1 répétition)."],
+   ["Bassin qui tourne", "Dos qui se creuse", "Aller trop vite"],
+   [(figure(g0), "Départ"), (figure(g1), "Bras et jambe opposés tendus")])
