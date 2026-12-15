@@ -345,3 +345,7 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - **V4 avec musique** : « Inspired » – Kevin MacLeod (incompetech.com, CC BY 4.0, `public/music/inspired.mp3`), piano/cordes/batterie, montante, non électro ; mixée sous le documentaire V3 (fondu d'entrée 2,5 s, sortie 4 s), baissée automatiquement quand on parle (sidechain). Livré : `out/J0-Documentaire-Paysage-V4-AVEC-MUSIQUE.mp4` (V3 = version sans musique). Crédit à mettre dans la description.
 - « Inspired » refusée (« j'aime pas »). **V5** : 2 essais — ROCK = « Hotrock » (Kevin MacLeod, déjà validée sur Jour 5) ; EPIQUE = « Movement Proposition » (Kevin MacLeod, orchestral). Même mixage (baisse auto sous la voix). Livrés : `out/J0-Documentaire-Paysage-V5-MUSIQUE-ROCK.mp4` / `-EPIQUE.mp4`.
 - Couverture finale avec la photo médaille (IMG_9582) : `Couverture-J0-Medaille.jpg` (vertical, « Mon premier trail · 26 km · le documentaire »).
+
+### Cilaos — V1 (15/12/2026) — montage simple sans son
+- 33 rushes (Release `rushes-20261215-1108`, sortie du 14/12) : route de Cilaos (pont, tunnel, voiture, « Bienvenue à Cilaos », église) puis rando (panneau, sentier, roches, bassin, amie, escalade, selfie, vues, rivière, canyon, nuages).
+- Demande : « fais un truc simple, prends les meilleures images, enlève le son ». 21 plans de 1,8 à 3 s dans l'ordre, paysage 1920×1080, aucun texte, aucun son, étalonnage léger, fondu de fin. Livré : `out/Cilaos-V1-SANS-SON.mp4` (48 s, 33 Mo).
