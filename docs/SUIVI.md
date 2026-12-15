@@ -349,3 +349,4 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 ### Cilaos — V1 (15/12/2026) — montage simple sans son
 - 33 rushes (Release `rushes-20261215-1108`, sortie du 14/12) : route de Cilaos (pont, tunnel, voiture, « Bienvenue à Cilaos », église) puis rando (panneau, sentier, roches, bassin, amie, escalade, selfie, vues, rivière, canyon, nuages).
 - Demande : « fais un truc simple, prends les meilleures images, enlève le son ». 21 plans de 1,8 à 3 s dans l'ordre, paysage 1920×1080, aucun texte, aucun son, étalonnage léger, fondu de fin. Livré : `out/Cilaos-V1-SANS-SON.mp4` (48 s, 33 Mo).
+- **V2** : ajout au départ de 2 vues de montagne sur la route (IMG_3314 2,8 s, IMG_3310 2,6 s) avant le pont. 53 s. Livré : `out/Cilaos-V2-SANS-SON.mp4`.
