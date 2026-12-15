@@ -351,3 +351,8 @@ Légende : ✅ fait · 🟡 en cours · ⬜ à faire · ⛔ bloqué
 - Demande : « fais un truc simple, prends les meilleures images, enlève le son ». 21 plans de 1,8 à 3 s dans l'ordre, paysage 1920×1080, aucun texte, aucun son, étalonnage léger, fondu de fin. Livré : `out/Cilaos-V1-SANS-SON.mp4` (48 s, 33 Mo).
 - **V2** : ajout au départ de 2 vues de montagne sur la route (IMG_3314 2,8 s, IMG_3310 2,6 s) avant le pont. 53 s. Livré : `out/Cilaos-V2-SANS-SON.mp4`.
 - **V3** : fin sans doublon (retiré le 2e plan de canyon presque identique), ajout de la vue sur les pics depuis la route du départ de rando, chaque rush n'apparaît qu'une fois. 54 s. Livré : `out/Cilaos-V3-SANS-SON.mp4`.
+
+### Cilaos V4 (15/12/2026) — `out/Cilaos-V4-SANS-SON.mp4`
+- Demande : « faire sortir des montagnes le nom de la rando BASSIN ROCHE ».
+- Premier plan (i_3314) allongé à 3,8 s : titre « BASSIN ROCHE » (Montserrat 900, blanc) qui monte de derrière la crête, visible seulement dans le ciel (masque ciel image par image), passe derrière les arbres, puis s'efface. Reste du montage identique à V3 (55 s, sans son, 38,9 Mo).
+- Script : `tools/cilaos/titre_bassin_roche.py`, liste des plans : `tools/cilaos/plans_v4.txt`.
