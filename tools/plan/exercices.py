@@ -301,3 +301,15 @@ ex("bird_dog", "Bird dog", "Gainage, bas du dos, fessiers (protège le dos du co
     "Reviens et change de côté (1 + 1 = 1 répétition)."],
    ["Bassin qui tourne", "Dos qui se creuse", "Aller trop vite"],
    [(figure(g0), "Départ"), (figure(g1), "Bras et jambe opposés tendus")])
+
+# --- Vélo d'appartement (cardio) ----------------------------------------------
+vb = dict(head=(122, 52), neck=(112, 68), sh=(112, 70), hip=(84, 112), k=(118, 124), f=(110, 166), k2=(106, 138), f2=(94, 178),
+          e=(128, 86), h=(142, 98), e2=(124, 88), h2=(138, 100))
+ex("velo", "Vélo d'appartement (cardio)", "Cœur, cuisses (sans choc pour les articulations)",
+   ["Règle la selle : jambe presque tendue quand la pédale est en bas.",
+    "Résistance moyenne, cadence 80-90 tours/min.",
+    "Buste relâché, mains posées sur le guidon sans t'appuyer de tout ton poids.",
+    "Tu dois être essoufflé mais capable de parler (5-6/10)."],
+   ["Selle trop basse (genoux qui souffrent)", "Résistance trop dure qui fait pédaler lentement", "Dos rond et épaules crispées"],
+   [(figure(vb, [("line", 84, 118, 98, 172, 6, SOFT), ("line", 142, 98, 132, 172, 6, SOFT), ("line", 70, 116, 96, 116, 6, INK),
+                 ("rect", 66, 172, 96, 8), ("line", 134, 98, 150, 98, 5, INK)]), "Position")])

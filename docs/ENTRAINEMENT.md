@@ -2,7 +2,13 @@
 
 Quentin vient de finir son premier trail (Leu Trail des Musées, 26 km / 560 D+, 6 déc. 2026).
 Objectif suivant : **10 km le dimanche 31 janvier 2027** et **perdre du poids**.
-Abonnement salle **Keep Cool** (renforcement **3×/semaine** depuis le 13/12 : A lundi, C mardi soir en double avec le footing du matin, B jeudi ; le vendredi reste un vrai repos). Plus de run social (arrêté le 11/12) : remplacé par une course normale le mercredi.
+
+**Nouvelle organisation (demandée le 20/12/2026)** : inscrit à la salle Keep Cool le 19/12, il commence sa prépa le **lundi 21/12** (= semaine 1).
+- **Lundi = randonnée** chaque semaine → jamais de salle le lundi.
+- Du mardi au dimanche : **4 séances salle + 2 courses** (dont 1 sortie longue).
+- Semaine type : Mar salle A (haut du corps + gainage) · Mer course de qualité · Jeu salle B (jambes spécial coureur + tapis) · Ven salle C (haut du corps 2 + vélo) · Sam salle D (cardio + gainage, jambes légères) · Dim sortie longue.
+- Pas de jour de repos complet prévu (le lundi rando est « actif ») : s'il est très fatigué, il saute la séance D.
+- Les anciennes semaines (14-20 et 21-27 déc., ancien format 4 courses + 3 salles, jamais faites) sont dans `plan/archive/`.
 
 Une nouvelle semaine est envoyée **chaque dimanche** (tâche programmée). Ce fichier garde toutes les semaines
 envoyées et les retours de Quentin, pour adapter la suite.
@@ -14,18 +20,15 @@ Objectif proposé : **10 km en 55 min (5:30 /km)**, à revoir après la semaine 
 - **Allure 10 km (objectif)** : 5:30 /km.
 - **Rapide (fractionné court)** : 5:00-5:15 /km.
 
-## Les 7 semaines
+## Les 6 semaines
 | Semaine | Dates | Thème |
 |---|---|---|
-| 1 | 14-20 déc. | Reprise après le trail, poser les habitudes salle |
-| 2 | 21-27 déc. | Base (semaine de Noël, souple) |
-| 3 | 28 déc.-3 janv. | Développement : premier travail d'allure 10 km |
-| 4 | 4-10 janv. | Développement + test 5 km |
-| 5 | 11-17 janv. | Semaine la plus chargée |
-| 6 | 18-24 janv. | Spécifique 10 km, dernière grosse séance |
-| 7 | 25-31 janv. | Affûtage, course le dimanche 31 |
-
-Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 3 séances Keep Cool (A force tout le corps, B spécial coureur + cardio, C haut du corps + gainage) + 1 jour de repos complet.
+| 1 | 21-27 déc. | Découverte de la salle (Noël : salle C le mercredi soir, vendredi repos) |
+| 2 | 28 déc.-3 janv. | Base, premier travail d'allure 10 km |
+| 3 | 4-10 janv. | Développement + test 5 km |
+| 4 | 11-17 janv. | Semaine la plus chargée |
+| 5 | 18-24 janv. | Spécifique 10 km, dernière grosse séance |
+| 6 | 25-31 janv. | Affûtage (salle allégée), course le dimanche 31 |
 
 ## Les 5 règles pour perdre du poids sans abîmer la prépa
 1. Petit déficit seulement (environ 300-400 kcal/jour) : on ne court pas à jeun le ventre vide sur les séances dures.
@@ -36,7 +39,24 @@ Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 3 s�
 
 ---
 
-## Semaine 1 — du lundi 14 au dimanche 20 décembre 2026 (reprise)
+## Semaine 1 — du lundi 21 au dimanche 27 décembre 2026 (découverte salle, Noël)
+| Jour | Séance |
+|---|---|
+| Lundi | **Randonnée** |
+| Mardi | **Salle A** haut du corps + gainage (DC 2×10-12, tirage vertical 35-45, dév. épaules 2×6-8, tirage assis 30-40, planche, bird dog) |
+| Mercredi | **Fractionné 8 × 1 min** (matin) + **Salle C** (soir, exceptionnel Noël : pompes, rowing 1 bras 12-16, tirage vertical, gainage latéral, vélo 15′) |
+| Jeudi | **Salle B** le matin : squat goblet 10-14, RDL 2×8-10, step-up, hip thrust 20-30, mollets, dead bug, tapis incliné 15′ |
+| Vendredi | **Repos – Noël** |
+| Samedi | **Salle D** cardio + gainage : vélo 15′, tirage assis 3×15, planche, dead bug, bird dog, tapis 15′ |
+| Dimanche | **Sortie longue 9 km** EF + pesée |
+PDF : `out/plan/Semaine-1.pdf` (source `plan/semaine-1.json`). Nouvel exercice « vélo d'appartement » dans `tools/plan/exercices.py`.
+
+
+# Archives (ancien format, non réalisé)
+
+---
+
+## (Archive, ancien format) Semaine 1 — du lundi 14 au dimanche 20 décembre 2026 (reprise)
 | Jour | Séance |
 |---|---|
 | Lundi | **Keep Cool – Séance A (force, tout le corps)** — voir détail |
@@ -73,7 +93,7 @@ Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 3 s�
 
 ---
 
-## Semaine 2 — du lundi 21 au dimanche 27 décembre 2026 (base, Noël)
+## (Archive, ancien format) Semaine 2 — du lundi 21 au dimanche 27 décembre 2026 (base, Noël)
 Pas de retour de Quentin sur la semaine 1 au moment de l'envoi (poids, charges, allures inconnus) → progression prudente.
 | Jour | Séance |
 |---|---|

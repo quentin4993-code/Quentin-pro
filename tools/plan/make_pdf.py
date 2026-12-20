@@ -121,14 +121,14 @@ h2{{font-family:Mont;font-weight:800;font-size:19pt;margin:2mm 0 4mm}} h3{{margi
 .cal{{display:grid;grid-template-columns:repeat(7,1fr);gap:2mm;margin-bottom:12mm}}
 .cd{{border-radius:3mm;padding:3mm 2mm;min-height:30mm;background:#2c2926;display:flex;flex-direction:column;gap:2mm}}
 .cd b{{font-size:10pt}} .cd span{{font-size:8pt;color:#ddd;line-height:1.3}}
-.cd.salle{{background:#3b3f57}} .cd.course{{background:{ORANGE}}} .cd.repos{{background:#2c2926;opacity:.7}} .cd.double{{background:linear-gradient(135deg,{ORANGE} 50%,#3b3f57 50%)}}
+.cd.salle{{background:#3b3f57}} .cd.course{{background:{ORANGE}}} .cd.repos{{background:#2c2926;opacity:.7}} .cd.rando{{background:#4f7a4a}} .cd.double{{background:linear-gradient(135deg,{ORANGE} 50%,#3b3f57 50%)}}
 .goal{{display:flex;gap:6mm;margin-bottom:10mm}} .goal div{{flex:1;border:1px solid #3a3632;border-radius:3mm;padding:4mm}}
 .goal b{{display:block;font-size:17pt}} .goal span{{font-size:8.5pt;color:#bbb}}
 .intro{{font-size:11pt;line-height:1.55;color:#e8e2db}}
 table{{width:100%;border-collapse:collapse;margin-bottom:6mm}} td,th{{padding:2.4mm 3mm;border-bottom:1px solid #eee5dc;text-align:left;vertical-align:top}}
 th{{font-size:8.5pt;color:#6f6860;text-transform:uppercase}}
 .week td.j{{width:24mm;font-weight:700}} .week tr td span{{color:#5c564f;font-size:9.5pt}}
-.week tr.salle td.j{{border-left:3mm solid #3b3f57}} .week tr.course td.j{{border-left:3mm solid {ORANGE}}} .week tr.repos td.j{{border-left:3mm solid #c9c2ba}} .week tr.double td.j{{border-left:3mm solid {ORANGE};box-shadow:inset 3mm 0 0 -1.5mm #3b3f57}}
+.week tr.salle td.j{{border-left:3mm solid #3b3f57}} .week tr.course td.j{{border-left:3mm solid {ORANGE}}} .week tr.repos td.j{{border-left:3mm solid #c9c2ba}} .week tr.rando td.j{{border-left:3mm solid #4f7a4a}} .week tr.double td.j{{border-left:3mm solid {ORANGE};box-shadow:inset 3mm 0 0 -1.5mm #3b3f57}}
 .zones i,.leg i{{display:inline-block;width:3mm;height:3mm;border-radius:1mm;margin-right:2mm;vertical-align:middle}}
 .note{{background:#f6efe7;border-left:2mm solid {ORANGE};padding:3.5mm 4mm;border-radius:2mm;line-height:1.5}}
 .sh .sub{{color:#5c564f;margin:-2mm 0 3mm}} .steps{{display:flex;flex-wrap:wrap;gap:1.5mm;margin-bottom:4mm}}

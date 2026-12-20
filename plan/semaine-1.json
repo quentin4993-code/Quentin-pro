@@ -1,52 +1,52 @@
 {
  "num": 1,
- "dates": "Du lundi 14 au dimanche 20 décembre 2026",
- "theme": "Reprise après le trail · on installe les habitudes à la salle",
+ "dates": "Du lundi 21 au dimanche 27 décembre 2026",
+ "theme": "Semaine 1 · on découvre la salle et on pose le rythme",
  "objectif": "10 km en 55 min",
- "volume": "≈ 28 km",
- "intro": "Une semaine pour relancer la machine en douceur après les 26 km du Leu Trail. 3 séances à la salle : A (force), B (spécial coureur) et C (haut du corps, le mardi soir après le footing du matin). Les charges restent modérées : le but est d'apprendre les bons mouvements.",
+ "volume": "≈ 16 km (+ rando)",
+ "intro": "Ta toute première semaine de prépa pour le 10 km du 31 janvier ! Le rythme de chaque semaine : randonnée le lundi, 4 séances à la salle Keep Cool et 2 courses (une séance de vitesse le mercredi, une sortie longue le dimanche). Cette semaine, c'est Noël : la salle du vendredi passe exceptionnellement au mercredi soir, et vendredi 25 tu te reposes. Charges légères : tu viens de t'inscrire, le but est d'apprendre les bons mouvements.",
  "jours": [
   {
    "jour": "Lundi",
-   "court": "Salle A force",
-   "type": "salle",
-   "titre": "Keep Cool · Séance A (force, tout le corps)",
-   "detail": "≈ 50 min · détail dans les pages « Séance A »"
+   "court": "Randonnée",
+   "type": "rando",
+   "titre": "Randonnée (pas de salle)",
+   "detail": "Ta sortie du lundi compte comme une séance d'endurance. Bois bien, mange bien le soir."
   },
   {
    "jour": "Mardi",
-   "court": "Footing 35′ + Salle C",
-   "type": "double",
-   "titre": "Footing 35 min (matin) + Keep Cool · Séance C (soir)",
-   "detail": "Matin : footing facile 6:45-7:15 /km · Soir : haut du corps + gainage (≈ 45 min)"
+   "court": "Salle A haut",
+   "type": "salle",
+   "titre": "Keep Cool · Séance A (haut du corps + gainage)",
+   "detail": "≈ 50 min · les jambes récupèrent de la rando"
   },
   {
    "jour": "Mercredi",
-   "court": "Footing 40′ + accél.",
-   "type": "course",
-   "titre": "Footing 40 min + 4 accélérations",
-   "detail": "Endurance, puis 4 × 80 m en accélérant"
+   "court": "Fractionné + Salle C",
+   "type": "double",
+   "titre": "Fractionné 8 × 1 min (matin) + Keep Cool · Séance C (soir)",
+   "detail": "Matin : 15′ facile + 8 × (1′ rapide / 1′ trot) + 10′ facile · Soir : haut du corps 2 + vélo (≈ 45 min) — exceptionnel à cause de Noël"
   },
   {
    "jour": "Jeudi",
-   "court": "Salle B coureur",
+   "court": "Salle B jambes",
    "type": "salle",
-   "titre": "Keep Cool · Séance B (spécial coureur + cardio)",
-   "detail": "≈ 55 min · détail dans les pages « Séance B »"
+   "titre": "Keep Cool · Séance B (jambes spécial coureur + tapis) — le matin",
+   "detail": "≈ 55 min · veille de Noël : vérifie les horaires sur l'appli"
   },
   {
    "jour": "Vendredi",
-   "court": "Repos",
+   "court": "Repos (Noël)",
    "type": "repos",
-   "titre": "Repos complet",
-   "detail": "Marche si tu veux + 10 min d'étirements"
+   "titre": "Repos complet · Joyeux Noël 🎄",
+   "detail": "Les semaines suivantes, c'est le jour de la séance C."
   },
   {
    "jour": "Samedi",
-   "court": "Fractionné 8×1′",
-   "type": "course",
-   "titre": "Fractionné 8 × 1 min",
-   "detail": "15′ facile + 8 × (1′ rapide / 1′ trot) + 10′ facile"
+   "court": "Salle D cardio",
+   "type": "salle",
+   "titre": "Keep Cool · Séance D (cardio + gainage, jambes légères)",
+   "detail": "≈ 45 min · rien de lourd pour les jambes : demain, sortie longue"
   },
   {
    "jour": "Dimanche",
@@ -77,13 +77,14 @@
   }
  ],
  "regle": "Règle d'or : si tu es très fatigué ou si tu as une douleur, tu remplaces la séance du jour par du repos ou de la marche. Mieux vaut une séance en moins qu'une blessure.",
+ "charge_info": "Comment choisir la charge : prends un poids avec lequel les 2 dernières répétitions sont difficiles mais encore propres. Si tu finis la série facilement, monte de 2 kg la série suivante. Si le mouvement devient moche (dos rond, genoux qui rentrent), baisse.",
  "salle": [
   {
    "lettre": "A",
-   "jour": "Lundi",
-   "titre": "Séance A · Force, tout le corps",
+   "jour": "Mardi",
+   "titre": "Séance A · Haut du corps + gainage",
    "duree": "≈ 50 min",
-   "but": "Construire de la force et du muscle (ça brûle plus de calories au repos)",
+   "but": "Muscler le haut du corps (plus de muscle = plus de calories brûlées) pendant que les jambes récupèrent de la rando",
    "exercices": [
     {
      "ex": "echauffement",
@@ -92,22 +93,10 @@
      "charge": "facile"
     },
     {
-     "ex": "squat_goblet",
-     "series": "4 × 10",
-     "repos": "1 min 30",
-     "charge": "12-16 kg"
-    },
-    {
-     "ex": "rdl",
-     "series": "3 × 10",
-     "repos": "1 min 30",
-     "charge": "2 × 10-12 kg"
-    },
-    {
      "ex": "dc_halteres",
      "series": "3 × 10",
      "repos": "1 min 30",
-     "charge": "2 × 12-14 kg"
+     "charge": "2 × 10-12 kg"
     },
     {
      "ex": "tirage_vertical",
@@ -116,54 +105,10 @@
      "charge": "35-45 kg"
     },
     {
-     "ex": "fentes",
-     "series": "3 × 8 / jambe",
-     "repos": "1 min 30",
-     "charge": "2 × 8 kg"
-    },
-    {
-     "ex": "planche",
-     "series": "3 × 40 s",
-     "repos": "45 s",
-     "charge": "poids du corps"
-    },
-    {
-     "ex": "planche_laterale",
-     "series": "2 × 30 s / côté",
-     "repos": "45 s",
-     "charge": "poids du corps"
-    }
-   ],
-   "deroule": [
-    "Arrive en tenue de sport et baskets propres, avec une gourde et une serviette. Prends ton PDF ouvert sur la page de la séance.",
-    "Échauffement : 8 min de rameur ou de vélo, facile, puis 2 × 10 squats sans poids et 10 grands cercles de bras.",
-    "Fais les exercices DANS L'ORDRE. Toutes les séries d'un exercice, puis tu passes au suivant.",
-    "Chronomètre ton repos (minuteur du téléphone) : 1 min 30 entre les séries. Ne raccourcis pas, c'est ce repos qui permet de bien pousser.",
-    "Rythme du mouvement : 2 secondes pour descendre, 1 seconde pour remonter. Souffle quand tu fais l'effort (en poussant ou en tirant).",
-    "Après chaque exercice, note la charge utilisée dans le carnet (dernière page).",
-    "Fin : 5 min d'étirements légers (cuisses, fessiers, dos, pectoraux) et bois."
-   ]
-  },
-  {
-   "lettre": "C",
-   "jour": "Mardi soir",
-   "titre": "Séance C · Haut du corps + gainage",
-   "duree": "≈ 45 min",
-   "but": "Muscler le haut du corps sans fatiguer les jambes, et un tronc solide pour bien courir",
-   "deroule": [
-    "Fais-la le soir, au moins 6 h après le footing du matin, avec un repas entre les deux.",
-    "Échauffement : 8 min de rameur facile + 10 grands cercles de bras + 10 pompes sur les genoux.",
-    "Pas d'exercice de jambes aujourd'hui : elles récupèrent du footing et préparent la séance B de jeudi.",
-    "Exercices dans l'ordre, toutes les séries d'un exercice avant de passer au suivant. Repos chronométré.",
-    "Rythme : 2 secondes pour descendre, 1 seconde pour pousser ou tirer. Souffle pendant l'effort.",
-    "Finis par 10 min de vélo facile pour bien récupérer, puis note tes charges dans le carnet."
-   ],
-   "exercices": [
-    {
-     "ex": "echauffement",
-     "series": "8 min",
-     "repos": "—",
-     "charge": "facile"
+     "ex": "dev_epaules",
+     "series": "3 × 10",
+     "repos": "1 min 15",
+     "charge": "2 × 6-8 kg"
     },
     {
      "ex": "rowing_assis",
@@ -172,43 +117,34 @@
      "charge": "30-40 kg"
     },
     {
-     "ex": "dev_epaules",
-     "series": "3 × 10",
-     "repos": "1 min 15",
-     "charge": "2 × 8-10 kg"
-    },
-    {
-     "ex": "pompes",
-     "series": "3 × 8-12",
-     "repos": "1 min",
+     "ex": "planche",
+     "series": "3 × 40 s",
+     "repos": "45 s",
      "charge": "poids du corps"
-    },
-    {
-     "ex": "tirage_vertical",
-     "series": "3 × 10",
-     "repos": "1 min 15",
-     "charge": "40-50 kg"
     },
     {
      "ex": "bird_dog",
      "series": "3 × 10",
      "repos": "45 s",
      "charge": "poids du corps"
-    },
-    {
-     "ex": "planche",
-     "series": "3 × 45 s",
-     "repos": "45 s",
-     "charge": "poids du corps"
     }
+   ],
+   "deroule": [
+    "Première séance : arrive 10 min plus tôt pour repérer les machines (poulie haute, poulie basse, bancs, haltères). N'hésite pas à demander à un coach de la salle de te montrer le réglage.",
+    "Échauffement : 8 min de rameur facile + 10 grands cercles de bras + 10 pompes sur les genoux.",
+    "Fais les exercices DANS L'ORDRE. Toutes les séries d'un exercice, puis tu passes au suivant.",
+    "Chronomètre ton repos (minuteur du téléphone). Ne raccourcis pas, c'est ce repos qui permet de bien pousser.",
+    "Rythme du mouvement : 2 secondes pour descendre, 1 seconde pour pousser ou tirer. Souffle pendant l'effort.",
+    "Note la charge de chaque exercice dans le carnet (dernière page).",
+    "Fin : 5 min d'étirements légers (pectoraux, dos, épaules) et bois."
    ]
   },
   {
-   "lettre": "B",
-   "jour": "Jeudi",
-   "titre": "Séance B · Spécial coureur + cardio",
-   "duree": "≈ 55 min",
-   "but": "Des jambes solides pour courir vite et sans blessure, puis du cardio doux",
+   "lettre": "C",
+   "jour": "Mercredi soir (exceptionnel)",
+   "titre": "Séance C · Haut du corps 2 + vélo",
+   "duree": "≈ 45 min",
+   "but": "Un deuxième passage sur le haut du corps avec d'autres mouvements, et du cardio sans choc",
    "exercices": [
     {
      "ex": "echauffement",
@@ -217,16 +153,74 @@
      "charge": "facile"
     },
     {
-     "ex": "presse",
-     "series": "3 × 12",
+     "ex": "pompes",
+     "series": "3 × 8-12",
+     "repos": "1 min",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "rowing_un_bras",
+     "series": "3 × 10 / bras",
+     "repos": "1 min",
+     "charge": "12-16 kg"
+    },
+    {
+     "ex": "tirage_vertical",
+     "series": "3 × 10",
+     "repos": "1 min 15",
+     "charge": "40-50 kg"
+    },
+    {
+     "ex": "planche_laterale",
+     "series": "2 × 30 s / côté",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "velo",
+     "series": "15 min",
+     "repos": "—",
+     "charge": "résistance moyenne"
+    }
+   ],
+   "deroule": [
+    "Cette semaine seulement : le mercredi soir, au moins 6 h après le fractionné du matin, avec un repas entre les deux. Les semaines suivantes, elle sera le vendredi.",
+    "Échauffement : 5 min de rameur facile + 10 cercles de bras.",
+    "Pas d'exercice lourd pour les jambes : elles ont couru le matin et travaillent demain (séance B).",
+    "Exercices dans l'ordre, repos chronométré. Rythme : 2 s pour descendre, 1 s pour pousser ou tirer.",
+    "Finis par 15 min de vélo à allure moyenne (tu peux parler), puis note tes charges."
+   ]
+  },
+  {
+   "lettre": "B",
+   "jour": "Jeudi (matin)",
+   "titre": "Séance B · Jambes spécial coureur + tapis",
+   "duree": "≈ 55 min",
+   "but": "Des jambes solides pour courir plus vite et sans blessure, puis du cardio « brûle-graisses »",
+   "exercices": [
+    {
+     "ex": "echauffement",
+     "series": "5 min",
+     "repos": "—",
+     "charge": "facile"
+    },
+    {
+     "ex": "squat_goblet",
+     "series": "3 × 10",
      "repos": "1 min 30",
-     "charge": "60-80 kg"
+     "charge": "10-14 kg"
+    },
+    {
+     "ex": "rdl",
+     "series": "3 × 10",
+     "repos": "1 min 30",
+     "charge": "2 × 8-10 kg"
     },
     {
      "ex": "step_up",
-     "series": "3 × 10 / jambe",
+     "series": "3 × 8 / jambe",
      "repos": "1 min",
-     "charge": "2 × 6-8 kg"
+     "charge": "2 × 4-6 kg"
     },
     {
      "ex": "hip_thrust",
@@ -239,12 +233,6 @@
      "series": "3 × 15",
      "repos": "1 min",
      "charge": "poids du corps"
-    },
-    {
-     "ex": "rowing_un_bras",
-     "series": "3 × 10 / bras",
-     "repos": "1 min",
-     "charge": "14-18 kg"
     },
     {
      "ex": "dead_bug",
@@ -260,110 +248,70 @@
     }
    ],
    "deroule": [
-    "Même organisation que la séance A : gourde, serviette, PDF ouvert.",
-    "Échauffement : 5 min de vélo facile + 10 fentes sans poids + 15 montées sur la pointe des pieds.",
+    "Veille de Noël : vas-y le matin (vérifie les horaires sur l'appli Keep Cool). Gourde, serviette, PDF ouvert.",
+    "Échauffement : 5 min de vélo facile + 10 squats sans poids + 15 montées sur la pointe des pieds.",
     "Exercices dans l'ordre, toutes les séries d'un exercice avant de passer au suivant. Repos chronométré.",
-    "Les exercices sur une jambe (montée sur banc) : fais toutes les répétitions d'une jambe, puis l'autre, puis c'est 1 série.",
-    "Finis par les 15 min de tapis incliné : c'est le moment « brûle-graisses » de la semaine, ne le saute pas.",
-    "Note tes charges dans le carnet."
+    "Montée sur banc : fais toutes les répétitions d'une jambe, puis l'autre = 1 série.",
+    "Charges LÉGÈRES cette semaine : tu dois sentir les muscles travailler sans avoir de grosses courbatures dimanche pour la sortie longue.",
+    "Finis par les 15 min de tapis incliné, puis note tes charges."
+   ]
+  },
+  {
+   "lettre": "D",
+   "jour": "Samedi",
+   "titre": "Séance D · Cardio + gainage (jambes légères)",
+   "duree": "≈ 45 min",
+   "but": "Brûler des calories et renforcer le tronc sans fatiguer les jambes avant la sortie longue de dimanche",
+   "exercices": [
+    {
+     "ex": "velo",
+     "series": "15 min",
+     "repos": "—",
+     "charge": "résistance moyenne"
+    },
+    {
+     "ex": "rowing_assis",
+     "series": "3 × 15",
+     "repos": "1 min",
+     "charge": "25-35 kg"
+    },
+    {
+     "ex": "planche",
+     "series": "3 × 40 s",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "dead_bug",
+     "series": "3 × 10",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "bird_dog",
+     "series": "3 × 10",
+     "repos": "45 s",
+     "charge": "poids du corps"
+    },
+    {
+     "ex": "tapis",
+     "series": "15 min",
+     "repos": "—",
+     "charge": "pente 6-8 %"
+    }
+   ],
+   "deroule": [
+    "Séance facile à moyenne : tu dois sortir de la salle en forme, pas vidé. Demain, c'est la sortie longue.",
+    "Commence directement par 15 min de vélo : 5 min facile, puis 10 min à allure moyenne (tu peux encore parler).",
+    "Enchaîne le tirage assis et le gainage, repos chronométré.",
+    "Finis par 15 min de marche sur tapis incliné, pente un peu moins forte que jeudi (6-8 %).",
+    "Le soir : repas avec des féculents (riz, pâtes, patate douce) pour avoir de l'énergie dimanche."
    ]
   }
  ],
  "courses": [
   {
-   "jour": "Mardi",
-   "titre": "Footing en endurance",
-   "duree": "35 min",
-   "blocs": [
-    {
-     "min": 35,
-     "type": "ef",
-     "label": "35′ facile"
-    }
-   ],
-   "deroule": "35 minutes d'une traite, terrain plat.",
-   "allure": "6:45 – 7:15 /km.",
-   "conseil": "Si tu ne peux plus parler, ralentis : c'est ce footing lent qui construit le moteur.",
-   "avant": "Montre en mode « Course à pied ». Pas besoin de manger juste avant. Prends de l'eau si tu cours après 9 h (chaleur).",
-   "etapes": [
-    [
-     "0 → 5 min",
-     "Démarrage très doux",
-     "Pars encore plus lentement que ton allure de footing (7:15-7:30 /km). Le corps se met en route : c'est normal d'être raide au début."
-    ],
-    [
-     "5 → 30 min",
-     "Footing en EF",
-     "Stabilise ton allure entre 6:45 et 7:15 /km. Test : tu dois pouvoir dire une phrase entière sans être essoufflé. Si tu n'y arrives pas, ralentis, même si ça te paraît très lent. Petits pas, épaules relâchées, regard devant toi."
-    ],
-    [
-     "30 → 35 min",
-     "Fin relâchée",
-     "Garde la même allure, sans accélérer. Termine en te disant « j'aurais pu en faire encore 20 min » : c'est le bon dosage."
-    ],
-    [
-     "Après",
-     "Retour au calme + étirements",
-     "5 min de marche, puis 30 s par étirement : mollets (contre un mur), avant de cuisse (talon à la fesse), arrière de cuisse (jambe tendue sur un muret), fessiers (cheville sur le genou opposé, assis)."
-    ]
-   ],
-   "montre": "Écran à regarder : « Allure » et « Fréquence cardiaque ». Pas de chrono à battre aujourd'hui.",
-   "sensations": "Facile, 3-4/10. Respiration calme, tu pourrais discuter.",
-   "si": "Douleur à un genou, une cheville ou au tibia : arrête-toi, marche et rentre. Dis-le-moi dimanche."
-  },
-  {
    "jour": "Mercredi",
-   "titre": "Footing + accélérations",
-   "duree": "≈ 42 min",
-   "blocs": [
-    {
-     "min": 40,
-     "type": "ef",
-     "label": "40′ facile"
-    },
-    {
-     "min": 2,
-     "type": "lignes",
-     "label": "4×80 m"
-    }
-   ],
-   "deroule": "40 min facile, puis 4 accélérations de 80 m (marche retour entre chaque).",
-   "allure": "Endurance, puis accélérations progressives jusqu'à rapide.",
-   "conseil": "Les accélérations réveillent la foulée : reste relâché, épaules basses.",
-   "avant": "Repère une ligne droite plate de 80-100 m pour la fin (une rue calme, un front de mer).",
-   "etapes": [
-    [
-     "0 → 40 min",
-     "Footing en EF",
-     "Comme mardi : 6:45-7:15 /km, tu dois pouvoir parler. Commence doucement les 5 premières minutes."
-    ],
-    [
-     "40 → 41 min",
-     "Récupération",
-     "Marche 1 minute pour reprendre ton souffle avant les accélérations."
-    ],
-    [
-     "Accélération 1 à 4",
-     "4 × 80 m en accélérant",
-     "Pars en trottinant, accélère PROGRESSIVEMENT pendant 60 m jusqu'à presque ta vitesse maximale (9/10), tiens 3-4 secondes, puis ralentis doucement. Ce n'est pas un sprint : reste relâché, bras qui balancent d'avant en arrière, pas les épaules serrées."
-    ],
-    [
-     "Entre chaque",
-     "Marche retour",
-     "Reviens en marchant au point de départ (≈ 1 min). Repars quand tu as retrouvé ton souffle."
-    ],
-    [
-     "Après",
-     "Retour au calme + étirements",
-     "3 min de trot très lent, 3 min de marche, puis les mêmes étirements que mardi."
-    ]
-   ],
-   "montre": "Pendant les accélérations, ne regarde pas la montre : concentre-toi sur la sensation de vitesse et de légèreté.",
-   "sensations": "Footing 3-4/10, accélérations 8/10 mais très courtes. Tu dois finir en te sentant « réveillé », pas épuisé.",
-   "si": "Si une accélération tire derrière la cuisse (ischio), stoppe les accélérations et finis en marchant."
-  },
-  {
-   "jour": "Samedi",
    "titre": "Fractionné 8 × 1 min",
    "duree": "≈ 41 min",
    "blocs": [
@@ -445,7 +393,7 @@
    "deroule": "15 min facile, puis 8 fois : 1 min rapide + 1 min de trot. Finis par 10 min facile.",
    "allure": "Rapide : 5:00-5:15 /km. Trot : très lent, presque marcher.",
    "conseil": "Les 8 répétitions doivent être à la même vitesse : si la dernière est plus lente, tu es parti trop vite.",
-   "avant": "Mange léger 2 h avant (banane, pain + miel). Fais-la le matin tôt ou en fin de journée, pas en pleine chaleur. Programme la séance sur ta Garmin (voir encadré montre).",
+   "avant": "Mange léger 2 h avant (banane, pain + miel), ou fais-la tôt le matin après un petit encas. Pas en pleine chaleur. Programme la séance sur ta Garmin (voir encadré montre). Ce soir, séance C à la salle.",
    "etapes": [
     [
      "0 → 10 min",
@@ -524,9 +472,11 @@
   "Une source de protéines à chaque repas (viande, poisson, œufs, skyr, lentilles), surtout après la salle.",
   "Des féculents autour des séances (riz, patate douce, pâtes, fruits), moins le soir des jours de repos.",
   "Pas de boissons sucrées ni d'alcool en semaine. 2 L d'eau par jour.",
+  "Lundi rando : emporte de l'eau (1,5 L) et des en-cas (banane, fruits secs), et mange un vrai repas le soir. La rando brûle beaucoup, ne la fais pas le ventre vide.",
+  "Noël (jeudi soir et vendredi) : profite sans culpabiliser. Commence par les légumes et les protéines, un seul dessert, de l'eau entre chaque verre. On reprend normalement samedi.",
   "Pesée 1 fois par semaine : dimanche matin, à jeun, et note le chiffre dans le carnet."
  ],
- "retour": "Dimanche, envoie-moi : ton poids, ta fatigue sur 10, les charges que tu as utilisées et tes allures Strava. J'adapte la semaine 2 en fonction.",
+ "retour": "Dimanche 27, envoie-moi : ton poids, ta fatigue sur 10, les charges que tu as utilisées à la salle, tes allures Strava (fractionné et sortie longue) et comment s'est passée la rando. J'adapte la semaine 2.",
  "glossaire": [
   [
    "EF (endurance fondamentale)",
@@ -576,6 +526,5 @@
    "Fatigue sur 10 (RPE)",
    "Ta note de difficulté : 1 = très facile, 10 = impossible d'aller plus loin. Un footing EF doit rester vers 3-4/10, un fractionné vers 7-8/10."
   ]
- ],
- "charge_info": "Comment choisir la charge : prends un poids avec lequel les 2 dernières répétitions sont difficiles mais encore propres. Si tu finis la série facilement, monte de 2 kg la série suivante. Si le mouvement devient moche (dos rond, genoux qui rentrent), baisse."
+ ]
 }
