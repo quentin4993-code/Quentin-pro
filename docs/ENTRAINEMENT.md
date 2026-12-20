@@ -70,3 +70,18 @@ Chaque semaine : 4 courses (2 footings EF / 1 qualité / 1 sortie longue) + 3 s�
 **Retour à me donner dimanche** : poids, sensations (jambes, fatigue), allures Strava des séances.
 
 **PDF détaillé** (demandé le 11/12) : chaque semaine = `plan/semaine-N.json` → `python3 tools/plan/make_pdf.py plan/semaine-N.json` → `out/plan/Semaine-N.pdf` (couverture, semaine en un coup d'œil, allures, fiches exercices avec dessins début/fin + séries/repos/charge + consignes + erreurs, sorties avec frise des blocs, nutrition, carnet de charges à remplir). Exercices et dessins : `tools/plan/exercices.py`.
+
+---
+
+## Semaine 2 — du lundi 21 au dimanche 27 décembre 2026 (base, Noël)
+Pas de retour de Quentin sur la semaine 1 au moment de l'envoi (poids, charges, allures inconnus) → progression prudente.
+| Jour | Séance |
+|---|---|
+| Lundi | **Keep Cool – Séance A** (charges +1 à 2 kg : squat goblet 14-18 kg, RDL 2×12-14, DC 2×14-16, tirage 40-50, fentes 2×10, planche 3×45 s) |
+| Mardi | **Footing 40 min** EF (matin) + **Keep Cool – Séance C** (soir) |
+| Mercredi | **Footing 40 min** + **6 accélérations** de 80 m |
+| Jeudi | **Keep Cool – Séance B** le matin (veille de Noël), tapis incliné 20 min |
+| Vendredi | **Repos – Noël** |
+| Samedi | **Fartlek** : 15′ EF + **6 × (1′30 vite 5:10-5:25 / 1′30 trot)** + 10′ EF |
+| Dimanche | **Sortie longue 10 km** EF (≈1 h 10) · pesée |
+Volume ≈ 30 km. PDF : `out/plan/Semaine-2.pdf` (source `plan/semaine-2.json`). Mise en page PDF resserrée (cartes exercices) pour ne plus déborder.

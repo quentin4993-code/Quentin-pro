@@ -110,7 +110,7 @@ CSS = f'''
 @font-face{{font-family:Mont;src:url({FONT}/montserrat-latin-800-normal.woff2);font-weight:800}}
 @page{{size:A4;margin:0}}
 *{{box-sizing:border-box}} body{{margin:0;font-family:Inter;color:#1d1b19;font-size:10.5pt}}
-.page{{width:210mm;height:297mm;padding:16mm 15mm 14mm;position:relative;page-break-after:always;overflow:hidden;background:#fffdfb}}
+.page{{width:210mm;height:297mm;padding:14mm 15mm 14mm;position:relative;page-break-after:always;overflow:hidden;background:#fffdfb}}
 .foot{{position:absolute;bottom:7mm;left:15mm;right:15mm;font-size:8pt;color:#9a948e;border-top:1px solid #eee5dc;padding-top:2mm}}
 h1{{font-family:Mont;font-weight:800;font-size:64pt;margin:4mm 0 0;line-height:1}}
 h2{{font-family:Mont;font-weight:800;font-size:19pt;margin:2mm 0 4mm}} h3{{margin:0;font-size:13pt}}
@@ -133,10 +133,10 @@ th{{font-size:8.5pt;color:#6f6860;text-transform:uppercase}}
 .note{{background:#f6efe7;border-left:2mm solid {ORANGE};padding:3.5mm 4mm;border-radius:2mm;line-height:1.5}}
 .sh .sub{{color:#5c564f;margin:-2mm 0 3mm}} .steps{{display:flex;flex-wrap:wrap;gap:1.5mm;margin-bottom:4mm}}
 .steps span{{background:#f1ebe4;border-radius:5mm;padding:1mm 3mm;font-size:8.5pt}}
-.card{{border:1px solid #eadfd4;border-radius:3mm;padding:3.5mm 4mm;margin-bottom:4mm;break-inside:avoid;background:#fff}}
+.card{{border:1px solid #eadfd4;border-radius:3mm;padding:3mm 4mm;margin-bottom:3mm;break-inside:avoid;background:#fff}}
 .card-h{{display:flex;gap:3mm;align-items:center;margin-bottom:2mm}} .num{{background:{ORANGE};color:#fff;font-weight:700;border-radius:50%;width:8mm;height:8mm;display:flex;align-items:center;justify-content:center}}
 .mus{{margin:0;color:#7a736b;font-size:9pt}} .card-b{{display:flex;gap:4mm}}
-.figs{{display:flex;gap:2mm;flex:0 0 74mm}} figure{{margin:0;flex:0 0 calc(50% - 1mm);background:#f8f4ef;border-radius:2mm;padding:1mm}}
+.figs{{display:flex;gap:2mm;flex:0 0 64mm}} figure{{margin:0;flex:0 0 calc(50% - 1mm);background:#f8f4ef;border-radius:2mm;padding:1mm}}
 figure svg{{width:100%;height:auto;display:block}} figcaption{{text-align:center;font-size:8pt;color:#6f6860;font-weight:600}}
 .txt{{flex:1}} .dose{{display:flex;gap:2mm;margin-bottom:2mm}} .dose div{{flex:1;background:#1d1b19;color:#fff;border-radius:2mm;padding:1.5mm 2mm}}
 .dose b{{display:block;font-size:10.5pt}} .dose span{{font-size:7pt;color:#ccc}}
