@@ -51,6 +51,19 @@ Objectif proposé : **10 km en 55 min (5:30 /km)**, à revoir après la semaine 
 | Dimanche | **Sortie longue 9 km** EF + pesée |
 PDF : `out/plan/Semaine-1.pdf` (source `plan/semaine-1.json`). Nouvel exercice « vélo d'appartement » dans `tools/plan/exercices.py`.
 
+## Semaine 2 — du lundi 28 décembre 2026 au dimanche 3 janvier 2027 (base + allure 10 km)
+Pas de retour de Quentin sur la semaine 1 au moment de l'envoi → progression prudente (+1 à 2 kg).
+| Jour | Séance |
+|---|---|
+| Lundi | **Randonnée** |
+| Mardi | **Salle A** (DC 2×12-14, tirage vertical 40-50, dév. épaules 2×8-10, tirage assis 35-45, planche 3×45 s, bird dog) |
+| Mercredi | **3 × 5 min à l'allure 10 km** (5:30) : 15′ EF + 3 × (5′ / 2′ trot) + 10′ EF |
+| Jeudi | **Salle B** (squat goblet 12-16, RDL 2×10-12, step-up 2×6-8, hip thrust 25-35, mollets, dead bug, tapis 18′) |
+| Vendredi | **Salle C** (1er janvier : vérifier horaires ; si fermé → C samedi, D sautée) |
+| Samedi | **Salle D** cardio + gainage |
+| Dimanche | **Sortie longue 10 km** EF + pesée |
+PDF : `out/plan/Semaine-2.pdf` (source `plan/semaine-2.json`).
+
 
 # Archives (ancien format, non réalisé)
 
